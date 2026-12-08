@@ -2,7 +2,9 @@
 
 ## System Description
 A terminal-based Python application for managing undergraduate and graduate student records, recording grades, computing average and letter grades, sorting student records by average grade, saving and retrieving student data to and from a local text file.
+
 This is designed to run in a Linux shell on a Raspberry Pi.
+
 The application provides a command menu that lets users add student records, enter multiple grades per student, save records to students.txt, and read stored records.
 
 ## Classes and Their Methods
