@@ -29,7 +29,10 @@ Follow instructions from the Menu Command, access the functions and classes thro
 
 ## Deployment
 Upload the m9.py file onto a Linux shell on the Raspberry Pi:
-Create a directory within Linux. Create a file within the directory. Paste m9.py into the file. Use the command python3 m9.py to run the program onto the terminal.
+Create a directory within Linux.
+Create a file within the directory.
+Paste m9.py into the file.
+Use the command python3 m9.py to run the program onto the terminal.
 
 ## Testing
 This repository has a Testing File that runs different test cases. If any changes are made, test them with the included test file.
