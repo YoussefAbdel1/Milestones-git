@@ -1,1 +1,0 @@
-print("nigga what the fuck are you talking about")
